@@ -1,6 +1,8 @@
-# Transmission 4.1.4-1 for Entware x64-3.2
+# Transmission 4.1.5-1 for Entware x64-3.2
 
-Transmission 4.1.4 built for Entware x64-3.2 using GCC 14.3.0 and glibc 2.27.
+Transmission 4.1.5 built for Entware x64-3.2 using GCC 14.3.0 and glibc 2.27.
+
+This is an upstream security and bug-fix release. It fixes multiple vulnerabilities involving malicious peers and crafted network traffic, and updates bundled miniupnpc.
 
 ## Private GCC runtime
 
